@@ -1,5 +1,7 @@
 # agent-twitter-client
 
+> 🇨🇳 [查看项目中文介绍](README.zh-CN.md)
+
 This is a modified version of [@the-convocation/twitter-scraper](https://github.com/the-convocation/twitter-scraper) with added functionality for sending tweets and retweets. This package does not require the Twitter API to use and will run in both the browser and server.
 
 ## Installation
